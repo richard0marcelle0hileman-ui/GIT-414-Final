@@ -1,9 +1,0 @@
-Architecture Notes:
-
-All tokens were created in an effort to reduce the need to continuously review what colors were being used for what elements. A few tokens have been created to maintain spacing and styling for different parts of the page as well, in order to maintain a sense of consistency throughout the design.
-
-Layers were ordered in order of specialization, with items that would effect the page holistically at the beginning, other more specific styles following suit (or niche use cases).
-
-I attempted to keep naming as simple as possible, with tokens, layers and classes all maintaining generic names that would easily explain purpose.
-
-Browser checks were added at min widths 800, and 1300, to improve usability on larger screens following a mobile first design.
