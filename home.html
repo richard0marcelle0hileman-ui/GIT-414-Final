@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home Page | Alam Outdoors</title>
+  <meta name="description" content="A collection of different tips and campsites 
+  that will show you exactly where and how you will spend your next camping trip in 
+  Phoenix! Here at Alam, we offer all sorts of information about places to camp and 
+  explore around the Phoenix area. We have an assortment of pages covering gear, safety 
+  tips and even places that offer campsites. If you have ever had interest in seeing all 
+  the wonders this beautiful valley has to offer, then come by and learn about your next 
+  trip right here!">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+      <header class="header">
+          <h1>Home</h1>
+          
+        <nav class="navigation">
+            <div class="drop-menu">
+                <button class="button" aria-label="Open navigation menu">
+                  <img src="assets/drop_icon.svg" 
+                       width="80" 
+                       height="80"
+                       alt=""
+                       aria-hidden="true"
+                       >
+                </button>
+                <div class="drop-items">
+                    <a href="home.html" aria-current="page">Home</a>
+                    <a href="camping.html">Camping</a>
+                    <a href="gear.html">Gear</a>
+                    <a href="safety.html">Safety</a>
+                </div>
+            </div>
+        </nav>
+      </header>
+
+      <main>
+      <div class="hero">
+        <div class="hero-wrapper">
+          <div class="hero-image">
+            <img class="hero-pic"
+                          src="assets/hero-800.jpg"
+                          srcset="
+                            assets/hero-400.jpg 400w,
+                            assets/hero-800.jpg 800w,
+                            assets/hero-1024.jpg 1024w"
+                          sizes="90vw"
+                          width="1024"
+                          height="682"
+                          alt="">
+                          <div class="hero-content">
+                            <h1>Welcome to Alam Outdoors</h1>
+                            <p>Your guide to camping in Phoenix.</p>
+                          </div>
+          </div>
+            <section class="card welcome-card">
+                <div class="carousel" role="group" aria-label="Explore Alam Outdoors topics">
+                  <input type="radio" name="c-slide" id="slide-a" checked>
+                  <input type="radio" name="c-slide" id="slide-c">
+                  <input type="radio" name="c-slide" id="slide-g">
+                  <input type="radio" name="c-slide" id="slide-s">
+
+                <div class="carousel-contents">
+                  <div class="c-slide carousel-about">
+                    <h2>About Alam Outdoors</h2>
+                    <p>Alam outdoors is a Phoenix based company, here to introduce you to the wonderful
+                      opportunities that exist in and around this beautiful valley. On this site, you will
+                      find information about various campsites, places to purchase gear, safety tips and more!
+                      <br><br>
+                      To find out more, cycle through the options below or navigate to our other pages!
+                    </p>
+                  </div>
+                  <div class="c-slide carousel-camping">
+                    <h2>Learn about camping in Phoenix</h2>
+                    <p>Phoenix is a bustling metropolitan area that boasts wonderful nightlife, a wild party scene
+                      and a plethora of activities within its borders. While these are all wonderful options for a fun
+                      time, you would be doing a great disservice to yourself by skipping out on the beautiful Outdoors
+                      that Phoenix offers!From gorgeous gorges to magnificent mountains and even wonderful waters, Phoenix has it all! 
+                      
+                      If any of this interests you, you can visit our camping page to see just how much our valley has to offer! 
+                    </p>
+                  </div>
+                  <div class="c-slide carousel-gear">
+                    <h2>Learn about gear in Phoenix</h2>
+                    <p>When enjoying the outdoors in Phoenix, it is essential to both safety and comfort that you are well
+                      equipped. Phoenix is a hot desert with a lot of considerations to keep in mind. Things like a good 
+                      water source, proper boots, sleeping bags, pads and shelter all add up to the best experience possible.
+                      <br><br>
+                      If you are in need of good gear, you can find some additional information on our gear page!
+                    </p>
+                  </div>
+                  <div class="c-slide carousel-safety">
+                    <h2>Learn about being safe while camping</h2>
+                    <p>For as beautiful as Phoenix can be, its dangers cannot be understated. The valley is famously hot and
+                      boasts a range of potentially harmful flaura and fauna. In order to have the best experience here in
+                      Phoenix, it is essential to be prepared.
+                      <br><br>
+                      For more information on how to be safe in Phoenix, visit our safety page!
+                    </p>
+                  </div>
+                  <div class="carousel-options">
+                    <label for="slide-a" class="dot">
+                      <span class="hidden">About</span>
+                    </label>
+                    <label for="slide-c" class="dot">
+                      <span class="hidden">Camping</span>
+                    </label>
+                    <label for="slide-g" class="dot">
+                      <span class="hidden">Gear</span>
+                    </label>
+                    <label for="slide-s" class="dot">
+                      <span class="hidden">Safety</span>
+                    </label>
+                  </div>
+                </div>
+                </div>
+            </section>
+        </div>
+      </div>
+      </main>
+      <footer class="footer">
+        <p>contact us at Alam@asu.edu</p>
+      </footer>
+</body>
+</html>
